@@ -1,0 +1,16 @@
+node_modules
+.next
+.env*
+!.env.example
+.convex
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.hallmark
+.vercel
+
+*.mp4
+*.zip
+scripts/tour.mjs
+scripts/prep-tour.mjs
+scripts/live-check.mjs

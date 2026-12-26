@@ -1,0 +1,7 @@
+.convex
+*.zip
+.env*
+.hallmark
+node_modules
+.next
+docs

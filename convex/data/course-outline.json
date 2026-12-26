@@ -1,0 +1,54 @@
+{
+  "status": "proposedOutlineNotVerifiedVideos",
+  "modules": [
+    {
+      "slug": "welcome",
+      "titleHe": "היכרות ותמונת מצב",
+      "planningOutputHe": "מטרות ונתוני אירוע",
+      "published": false,
+      "videoUrl": null
+    },
+    {
+      "slug": "day-components",
+      "titleHe": "מרכיבי יום הבר מצווה",
+      "planningOutputHe": "בחירת שירותים ראשונית",
+      "published": false,
+      "videoUrl": null
+    },
+    {
+      "slug": "guest-brief",
+      "titleHe": "אפיון ורשימת אורחים",
+      "planningOutputHe": "בריף וכמות אורחים",
+      "published": false,
+      "videoUrl": null
+    },
+    {
+      "slug": "budget",
+      "titleHe": "תקציב ועלויות",
+      "planningOutputHe": "תקציב מול סל",
+      "published": false,
+      "videoUrl": null
+    },
+    {
+      "slug": "timeline",
+      "titleHe": "מודל כוכב שבתי ולו״ז",
+      "planningOutputHe": "תכנון סביב הטקס",
+      "published": false,
+      "videoUrl": null
+    },
+    {
+      "slug": "production",
+      "titleHe": "תיק הפקה והכנות",
+      "planningOutputHe": "אנשי קשר משימות וציוד",
+      "published": false,
+      "videoUrl": null
+    },
+    {
+      "slug": "bonuses",
+      "titleHe": "בונוסים",
+      "planningOutputHe": "לוקיישנים ורעיונות לאחר בדיקת עדכניות",
+      "published": false,
+      "videoUrl": null
+    }
+  ]
+}

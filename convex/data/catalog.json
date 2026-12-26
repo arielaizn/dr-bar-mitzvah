@@ -1,0 +1,149 @@
+{
+  "currency": "ILS",
+  "amountUnit": "agorot",
+  "vatIncluded": true,
+  "automaticSurchargePercent": 0,
+  "source": "supplied spec v1; unchanged in v2",
+  "services": [
+    {
+      "id": "musicians",
+      "titleHe": "תהלוכת נגנים",
+      "model": "sumOptions",
+      "durationMinutes": 20,
+      "minTotalQuantity": 2,
+      "options": {
+        "drum": 40000,
+        "saxophone": 45000,
+        "clarinet": 45000,
+        "guitar": 45000,
+        "trumpet": 45000
+      },
+      "included": [
+        "שופר לכל נגן",
+        "חופה יפה"
+      ],
+      "routeHe": "משער האשפות לכותל",
+      "asset": "musicians"
+    },
+    {
+      "id": "breakfast",
+      "titleHe": "ארוחת בוקר",
+      "model": "perPersonPlusOnce",
+      "perPersonAgorot": 6500,
+      "onceAgorot": 80000,
+      "minQuantity": 30,
+      "asset": "breakfast"
+    },
+    {
+      "id": "bus",
+      "titleHe": "אוטובוס סטנדרטי",
+      "model": "fixedConditional",
+      "amountAgorot": 275000,
+      "seats": 52,
+      "approvedCentralCities": [],
+      "included": [
+        "הלוך וחזור",
+        "צמוד לאורך היום"
+      ],
+      "asset": "bus"
+    },
+    {
+      "id": "digital-album",
+      "titleHe": "אלבום דיגיטלי",
+      "model": "addonOnce",
+      "amountAgorot": 85000,
+      "requires": "photography",
+      "asset": "photographer"
+    },
+    {
+      "id": "cantor",
+      "titleHe": "פייטן ואמן מנחה",
+      "model": "fixed",
+      "amountAgorot": 150000,
+      "included": [
+        "תהלוכה וטקס",
+        "הכנת המקום",
+        "תעודה"
+      ],
+      "asset": "cantor"
+    },
+    {
+      "id": "ezratIsrael",
+      "titleHe": "תוספת טקס בעזרת ישראל",
+      "model": "addonOnce",
+      "amountAgorot": 30000,
+      "requires": "cantor",
+      "asset": "torah"
+    },
+    {
+      "id": "photography",
+      "titleHe": "צילום",
+      "model": "exclusiveOptions",
+      "options": [
+        {
+          "id": "kotel",
+          "amountAgorot": 180000,
+          "durationMinutes": null
+        },
+        {
+          "id": "fullDayOne",
+          "amountAgorot": 230000,
+          "durationMinutes": null
+        },
+        {
+          "id": "fullDayTwo",
+          "amountAgorot": 290000,
+          "maxHours": 8
+        }
+      ],
+      "asset": "photographer"
+    },
+    {
+      "id": "balloons",
+      "titleHe": "בלונים",
+      "model": "exclusiveOptions",
+      "options": [
+        {
+          "id": "25",
+          "count": 25,
+          "amountAgorot": 27000
+        },
+        {
+          "id": "50",
+          "count": 50,
+          "amountAgorot": 45000
+        }
+      ],
+      "asset": "balloons"
+    },
+    {
+      "id": "shaarHashamayim",
+      "titleHe": "שער השמים",
+      "model": "perPerson",
+      "perPersonAgorot": 2000,
+      "minQuantity": null,
+      "asset": "torah"
+    },
+    {
+      "id": "scribalExperience",
+      "titleHe": "חוויית סת״ם",
+      "model": "fixed",
+      "amountAgorot": 75000,
+      "durationMinutes": null,
+      "maxGroupSize": null,
+      "asset": "scribe"
+    }
+  ],
+  "restaurantReferenceOnly": {
+    "adultFromAgorot": 17000,
+    "childMealFromAgorot": 13000,
+    "childMaxAgeInclusive": 10,
+    "requiresChildMeal": true,
+    "websiteCheckout": false
+  },
+  "publication": {
+    "allServicesRequireApprovedCapacity": true,
+    "missingDurationOrRequiredRulesMeansQuoteOnly": true,
+    "legacyPackagesEnabled": false
+  }
+}

@@ -1,0 +1,82 @@
+{
+ "1": {
+  "images": [
+   "1-1.webp",
+   "1-2.webp",
+   "1-3.webp"
+  ],
+  "source": "https://kedma-mamila.co.il/"
+ },
+ "3": {
+  "images": [
+   "3-1.webp",
+   "3-2.webp",
+   "3-3.webp"
+  ],
+  "source": "https://angelicarest.com/"
+ },
+ "4": {
+  "images": [
+   "4-1.webp",
+   "4-2.webp",
+   "4-3.webp"
+  ],
+  "source": "https://pitmaster.show/he/locations/jerusalem"
+ },
+ "6": {
+  "images": [
+   "6-1.webp",
+   "6-2.webp",
+   "6-3.webp"
+  ],
+  "source": "https://jackosstreet.co.il/"
+ },
+ "7": {
+  "images": [
+   "7-1.webp",
+   "7-2.webp",
+   "7-3.webp"
+  ],
+  "source": "https://lehembasar-jerusalem.co.il/"
+ },
+ "10": {
+  "images": [
+   "10-1.webp",
+   "10-2.webp",
+   "10-3.webp"
+  ],
+  "source": "https://seadolphin.co.il/"
+ },
+ "12": {
+  "images": [
+   "12-1.webp",
+   "12-2.webp",
+   "12-3.webp"
+  ],
+  "source": "https://rodriguezrest.co.il/"
+ },
+ "18": {
+  "images": [
+   "18-1.webp",
+   "18-2.webp",
+   "18-3.webp"
+  ],
+  "source": "https://www.modern.co.il/"
+ },
+ "24": {
+  "images": [
+   "24-1.webp",
+   "24-2.webp",
+   "24-3.webp"
+  ],
+  "source": "https://www.joy-grill.co.il/"
+ },
+ "25": {
+  "images": [
+   "25-1.webp",
+   "25-2.webp",
+   "25-3.webp"
+  ],
+  "source": "https://momento-events.co.il/"
+ }
+}

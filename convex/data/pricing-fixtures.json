@@ -1,0 +1,81 @@
+[
+  {
+    "case": "drum_and_sax",
+    "input": {
+      "drum": 1,
+      "saxophone": 1
+    },
+    "expectedAgorot": 85000
+  },
+  {
+    "case": "two_drums",
+    "input": {
+      "drum": 2
+    },
+    "expectedAgorot": 80000
+  },
+  {
+    "case": "single_musician",
+    "input": {
+      "drum": 1
+    },
+    "expectedError": "MIN_TWO_MUSICIANS"
+  },
+  {
+    "case": "breakfast30",
+    "input": {
+      "portions": 30
+    },
+    "expectedAgorot": 275000
+  },
+  {
+    "case": "breakfast50",
+    "input": {
+      "portions": 50
+    },
+    "expectedAgorot": 405000
+  },
+  {
+    "case": "breakfast29",
+    "input": {
+      "portions": 29
+    },
+    "expectedError": "MIN_30_PORTIONS"
+  },
+  {
+    "case": "balloons25",
+    "input": {
+      "option": "25"
+    },
+    "expectedAgorot": 27000
+  },
+  {
+    "case": "balloons50",
+    "input": {
+      "option": "50"
+    },
+    "expectedAgorot": 45000
+  },
+  {
+    "case": "cantor_ezrat",
+    "input": {
+      "cantor": 1,
+      "ezratIsrael": 1
+    },
+    "expectedAgorot": 180000
+  },
+  {
+    "case": "bus_unknown_city",
+    "input": {
+      "city": "unconfigured"
+    },
+    "expectedError": "QUOTE_REQUIRED"
+  },
+  {
+    "case": "restaurant_in_cart",
+    "input": {
+      "restaurant": true
+    },
+    "expectedError": "RESTAURANT_NOT_CHECKOUT_ITEM"
+  }
+]
